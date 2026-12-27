@@ -68,7 +68,7 @@ local Window = wmnr:CreateWindow({
 
 ---
 
-## ◈ Key system (Beta)
+## ◈ Key system (Beta-Test)
 
 ```lua
 wmnr:CreateWindow({
