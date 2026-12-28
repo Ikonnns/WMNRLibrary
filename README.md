@@ -16,7 +16,7 @@ Three-window layout · live themes · key system · watermark · dependencies ·
 <br>
 
 <!-- SCREENSHOT: upload the image to the repo as docs/preview.png (the line below picks it up automatically) -->
-![preview](docs/preview.png)
+![preview](preview.png)
 
 <br>
 
