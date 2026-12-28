@@ -6,7 +6,7 @@
 
 Three-window layout · live themes · key system · watermark · dependencies · config saving
 
-![version](https://img.shields.io/badge/version-2.2.0-ec5aa5?style=flat-square)
+![version](https://img.shields.io/badge/version-2.3.0-ec5aa5?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-4c8dbe?style=flat-square)
 ![language](https://img.shields.io/badge/language-Lua-blueviolet?style=flat-square&logo=lua)
 ![platform](https://img.shields.io/badge/platform-Roblox-red?style=flat-square&logo=roblox)
