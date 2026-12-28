@@ -12,7 +12,7 @@ Three-window layout · live themes · key system · watermark · dependencies ·
 ![platform](https://img.shields.io/badge/platform-Roblox-red?style=flat-square&logo=roblox)
 
 <!-- SCREENSHOT: upload the image to the repo as docs/preview.png (the line below picks it up automatically) -->
-![preview](docs/preview.png)
+![preview](preview.png)
 
 <br>
 
