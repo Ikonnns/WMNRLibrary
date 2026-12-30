@@ -516,7 +516,7 @@ end)
 
 <br>
 
-Updates, support and previews — come say hi.
+Updates, support and previews, Join our Discord.
 
 </div>
 
